@@ -1,0 +1,29 @@
+name: Pages
+
+# Нужно один раз включить: Settings - Pages - Source: GitHub Actions
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths: ["web/**"]
+
+permissions:
+  pages: write
+  id-token: write
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: node web/tools/check_maps.js
+      - run: python3 web/build.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

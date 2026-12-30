@@ -1,0 +1,3553 @@
+[
+ {
+  "id": 1,
+  "name": "Сокольники",
+  "n": 12,
+  "base": 0,
+  "best": 12,
+  "bestCombo": 4,
+  "need": 8,
+  "good": 11,
+  "combo": 3,
+  "rushN": 24,
+  "rushBest": 12,
+  "rushNeed": 8,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 2,
+    "y": 7,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 9,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Красносельская",
+  "n": 12,
+  "base": 0,
+  "best": 11,
+  "bestCombo": 4,
+  "need": 7,
+  "good": 10,
+  "combo": 3,
+  "rushN": 24,
+  "rushBest": 23,
+  "rushNeed": 16,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 1,
+    "y": 4,
+    "role": "b",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 9,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 5,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Комсомольская",
+  "n": 18,
+  "base": 0,
+  "best": 18,
+  "bestCombo": 12,
+  "need": 12,
+  "good": 17,
+  "combo": 9,
+  "rushN": 36,
+  "rushBest": 35,
+  "rushNeed": 24,
+  "secret": {
+   "type": "combo",
+   "k": 8
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 2,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 8,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Красные Ворота",
+  "n": 14,
+  "base": 0,
+  "best": 14,
+  "bestCombo": 6,
+  "need": 10,
+  "good": 13,
+  "combo": 4,
+  "rushN": 28,
+  "rushBest": 28,
+  "rushNeed": 19,
+  "secret": {
+   "type": "combo",
+   "k": 5
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 5,
+    "role": "p",
+    "dir": 0,
+    "after": 1.6325115831568837
+   },
+   {
+    "x": 5,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 0.6810389216989279
+   },
+   {
+    "x": 5,
+    "y": 2,
+    "role": "b",
+    "dir": 2,
+    "after": 8.22926138760522
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "name": "Чистые пруды",
+  "n": 14,
+  "base": 8,
+  "best": 14,
+  "bestCombo": 9,
+  "need": 10,
+  "good": 13,
+  "combo": 6,
+  "rushN": 28,
+  "rushBest": 28,
+  "rushNeed": 19,
+  "secret": {
+   "type": "noLost"
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 7,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "role": "b",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 10,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 1,
+    "role": "p",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Лубянка",
+  "n": 16,
+  "base": 0,
+  "best": 16,
+  "bestCombo": 4,
+  "need": 11,
+  "good": 15,
+  "combo": 3,
+  "rushN": 32,
+  "rushBest": 32,
+  "rushNeed": 22,
+  "secret": {
+   "type": "fast",
+   "k": 35
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 5,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 6,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "role": "b",
+    "dir": 3,
+    "after": 19.70473790820688
+   },
+   {
+    "x": 6,
+    "y": 9,
+    "role": "s",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 9,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Охотный Ряд",
+  "n": 16,
+  "base": 0,
+  "best": 15,
+  "bestCombo": 5,
+  "need": 10,
+  "good": 14,
+  "combo": 3,
+  "rushN": 32,
+  "rushBest": 31,
+  "rushNeed": 21,
+  "secret": {
+   "type": "noRole",
+   "role": "s"
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 4,
+    "y": 3,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 11,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 5,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 10,
+    "role": "p",
+    "dir": 2,
+    "after": 8.672722396440804
+   },
+   {
+    "x": 3,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "role": "p",
+    "dir": 1,
+    "after": 7.289593664929271
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Кропоткинская",
+  "n": 18,
+  "base": 0,
+  "best": 18,
+  "bestCombo": 8,
+  "need": 12,
+  "good": 17,
+  "combo": 6,
+  "rushN": 36,
+  "rushBest": 35,
+  "rushNeed": 24,
+  "secret": {
+   "type": "maxRoles",
+   "k": 4
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 4,
+    "y": 7,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "role": "s",
+    "dir": 3,
+    "after": 16.640179889509454
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "role": "b",
+    "dir": 1,
+    "after": 12.845339288469404
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "role": "p",
+    "dir": 1,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Курская",
+  "n": 16,
+  "base": 0,
+  "best": 15,
+  "bestCombo": 5,
+  "need": 10,
+  "good": 14,
+  "combo": 3,
+  "rushN": 32,
+  "rushBest": 32,
+  "rushNeed": 22,
+  "secret": {
+   "type": "maxRoles",
+   "k": 3
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 5,
+    "role": "b",
+    "dir": 0,
+    "after": 16.12811656901613
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "role": "p",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "name": "Таганская",
+  "n": 18,
+  "base": 7,
+  "best": 18,
+  "bestCombo": 6,
+  "need": 12,
+  "good": 17,
+  "combo": 4,
+  "rushN": 36,
+  "rushBest": 36,
+  "rushNeed": 25,
+  "secret": {
+   "type": "noLost"
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 7,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 8,
+    "role": "b",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 10,
+    "role": "p",
+    "dir": 1,
+    "after": 1.6925386938964948
+   },
+   {
+    "x": 1,
+    "y": 2,
+    "role": "p",
+    "dir": 0,
+    "after": 7.576159838354215
+   },
+   {
+    "x": 4,
+    "y": 8,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Павелецкая",
+  "n": 20,
+  "base": 0,
+  "best": 20,
+  "bestCombo": 6,
+  "need": 14,
+  "good": 18,
+  "combo": 4,
+  "rushN": 40,
+  "rushBest": 40,
+  "rushNeed": 28,
+  "secret": {
+   "type": "combo",
+   "k": 5
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 5,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 9,
+    "role": "p",
+    "dir": 3,
+    "after": 3.400762155652046
+   },
+   {
+    "x": 4,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "role": "s",
+    "dir": 1,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "name": "Добрынинская",
+  "n": 18,
+  "base": 5,
+  "best": 18,
+  "bestCombo": 4,
+  "need": 12,
+  "good": 17,
+  "combo": 3,
+  "rushN": 36,
+  "rushBest": 36,
+  "rushNeed": 25,
+  "secret": {
+   "type": "noRole",
+   "role": "b"
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 11,
+    "role": "s",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 11,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 10,
+    "role": "s",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 7.982504499959759
+   },
+   {
+    "x": 7,
+    "y": 10,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Октябрьская",
+  "n": 18,
+  "base": 0,
+  "best": 18,
+  "bestCombo": 6,
+  "need": 12,
+  "good": 17,
+  "combo": 4,
+  "rushN": 36,
+  "rushBest": 36,
+  "rushNeed": 25,
+  "secret": {
+   "type": "maxRoles",
+   "k": 4
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 2,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "role": "p",
+    "dir": 3,
+    "after": 11.121655511669815
+   },
+   {
+    "x": 2,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "role": "s",
+    "dir": 0,
+    "after": 24.602722553536296
+   },
+   {
+    "x": 3,
+    "y": 6,
+    "role": "b",
+    "dir": 2,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "name": "Парк культуры",
+  "n": 20,
+  "base": 0,
+  "best": 20,
+  "bestCombo": 7,
+  "need": 14,
+  "good": 18,
+  "combo": 5,
+  "rushN": 40,
+  "rushBest": 40,
+  "rushNeed": 28,
+  "secret": {
+   "type": "noLost"
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 4,
+    "y": 5,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 5,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 8,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 5,
+    "role": "s",
+    "dir": 1,
+    "after": 11.525669406400993
+   },
+   {
+    "x": 4,
+    "y": 10,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "name": "Киевская",
+  "n": 20,
+  "base": 8,
+  "best": 20,
+  "bestCombo": 8,
+  "need": 14,
+  "good": 18,
+  "combo": 6,
+  "rushN": 40,
+  "rushBest": 37,
+  "rushNeed": 25,
+  "secret": {
+   "type": "combo",
+   "k": 8
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 9,
+    "role": "b",
+    "dir": 3,
+    "after": 7.796267444966361
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "role": "b",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 1,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 1,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "name": "Новослободская",
+  "n": 22,
+  "base": 0,
+  "best": 16,
+  "bestCombo": 6,
+  "need": 11,
+  "good": 15,
+  "combo": 4,
+  "rushN": 44,
+  "rushBest": 25,
+  "rushNeed": 17,
+  "secret": {
+   "type": "combo",
+   "k": 5
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 6,
+    "y": 5,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "role": "r",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 6,
+    "role": "r",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 1,
+    "role": "b",
+    "dir": 1,
+    "after": 8.701594723388553
+   },
+   {
+    "x": 6,
+    "y": 11,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 6,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 11,
+    "role": "s",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 3,
+    "role": "s",
+    "dir": 3,
+    "after": 23.453584322705865
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "name": "Сокол",
+  "n": 16,
+  "base": 0,
+  "best": 12,
+  "bestCombo": 6,
+  "need": 8,
+  "good": 11,
+  "combo": 4,
+  "rushN": 32,
+  "rushBest": 29,
+  "rushNeed": 20,
+  "secret": {
+   "type": "combo",
+   "k": 5
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 4,
+    "y": 9,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "role": "g",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "role": "p",
+    "dir": 0,
+    "after": 6.463836266193539
+   },
+   {
+    "x": 6,
+    "y": 9,
+    "role": "g",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "name": "Аэропорт",
+  "n": 18,
+  "base": 0,
+  "best": 18,
+  "bestCombo": 4,
+  "need": 12,
+  "good": 17,
+  "combo": 3,
+  "rushN": 36,
+  "rushBest": 36,
+  "rushNeed": 25,
+  "secret": {
+   "type": "combo",
+   "k": 6
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 2,
+    "role": "p",
+    "dir": 1,
+    "after": 10.085189620149322
+   },
+   {
+    "x": 2,
+    "y": 5,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "name": "Динамо",
+  "n": 18,
+  "base": 0,
+  "best": 18,
+  "bestCombo": 6,
+  "need": 12,
+  "good": 17,
+  "combo": 4,
+  "rushN": 36,
+  "rushBest": 36,
+  "rushNeed": 25,
+  "secret": {
+   "type": "noLost"
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 5,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 2.0962134771980345
+   },
+   {
+    "x": 7,
+    "y": 2,
+    "role": "p",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "role": "p",
+    "dir": 1,
+    "after": 14.348321883007884
+   },
+   {
+    "x": 4,
+    "y": 7,
+    "role": "b",
+    "dir": 1,
+    "after": 33.88431301456876
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "name": "Белорусская",
+  "n": 18,
+  "base": 0,
+  "best": 17,
+  "bestCombo": 6,
+  "need": 12,
+  "good": 16,
+  "combo": 4,
+  "rushN": 36,
+  "rushBest": 27,
+  "rushNeed": 18,
+  "secret": {
+   "type": "combo",
+   "k": 5
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 4,
+    "role": "g",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 5,
+    "role": "g",
+    "dir": 2,
+    "after": 12.318384784739465
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "role": "g",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 9,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 5,
+    "role": "b",
+    "dir": 2,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "name": "Маяковская",
+  "n": 20,
+  "base": 0,
+  "best": 19,
+  "bestCombo": 8,
+  "need": 13,
+  "good": 17,
+  "combo": 6,
+  "rushN": 40,
+  "rushBest": 39,
+  "rushNeed": 27,
+  "secret": {
+   "type": "noRole",
+   "role": "s"
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 6,
+    "y": 2,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 10,
+    "role": "g",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 8,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 1,
+    "role": "p",
+    "dir": 1,
+    "after": 36.77362063026521
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "role": "g",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "role": "p",
+    "dir": 1,
+    "after": 30.705164049868472
+   },
+   {
+    "x": 7,
+    "y": 5,
+    "role": "g",
+    "dir": 2,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Тверская",
+  "n": 22,
+  "base": 0,
+  "best": 22,
+  "bestCombo": 8,
+  "need": 15,
+  "good": 20,
+  "combo": 6,
+  "rushN": 44,
+  "rushBest": 43,
+  "rushNeed": 30,
+  "secret": {
+   "type": "combo",
+   "k": 10
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 2,
+    "y": 7,
+    "role": "s",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 6,
+    "role": "b",
+    "dir": 1,
+    "after": 7.676138398237526
+   },
+   {
+    "x": 6,
+    "y": 8,
+    "role": "b",
+    "dir": 3,
+    "after": 1.4735849911812693
+   },
+   {
+    "x": 3,
+    "y": 8,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 4,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 8,
+    "role": "g",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 5,
+    "role": "p",
+    "dir": 0,
+    "after": 1.569294179789722
+   },
+   {
+    "x": 5,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "name": "Театральная",
+  "n": 22,
+  "base": 8,
+  "best": 21,
+  "bestCombo": 11,
+  "need": 15,
+  "good": 19,
+  "combo": 8,
+  "rushN": 44,
+  "rushBest": 43,
+  "rushNeed": 30,
+  "secret": {
+   "type": "combo",
+   "k": 9
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 4,
+    "y": 7,
+    "role": "g",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 8,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 11,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "role": "p",
+    "dir": 0,
+    "after": 14.757350012660027
+   },
+   {
+    "x": 4,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 6,
+    "role": "s",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "role": "g",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 11,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "name": "Новокузнецкая",
+  "n": 24,
+  "base": 0,
+  "best": 19,
+  "bestCombo": 5,
+  "need": 13,
+  "good": 17,
+  "combo": 3,
+  "rushN": 44,
+  "rushBest": 26,
+  "rushNeed": 18,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 3,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 9,
+    "role": "b",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "role": "g",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 5,
+    "role": "g",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 8,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 5,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 10,
+    "role": "g",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 9,
+    "role": "g",
+    "dir": 0,
+    "after": 3.12882343493402
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "role": "s",
+    "dir": 2,
+    "after": 19.915889232652262
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Площадь Революции",
+  "n": 18,
+  "base": 1,
+  "best": 16,
+  "bestCombo": 3,
+  "need": 11,
+  "good": 15,
+  "combo": 3,
+  "rushN": 36,
+  "rushBest": 35,
+  "rushNeed": 24,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 7,
+    "y": 10,
+    "role": "p",
+    "dir": 0,
+    "after": 3.9946572214830667
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "role": "p",
+    "dir": 2,
+    "after": 15.353927505202591
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 8,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "name": "Арбатская",
+  "n": 18,
+  "base": 0,
+  "best": 16,
+  "bestCombo": 5,
+  "need": 11,
+  "good": 15,
+  "combo": 3,
+  "rushN": 36,
+  "rushBest": 21,
+  "rushNeed": 14,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 10,
+    "role": "k",
+    "dir": 2,
+    "after": 25.404494365211576
+   },
+   {
+    "x": 3,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 2.8555742593016475
+   },
+   {
+    "x": 5,
+    "y": 9,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "name": "Смоленская",
+  "n": 18,
+  "base": 0,
+  "best": 15,
+  "bestCombo": 4,
+  "need": 10,
+  "good": 14,
+  "combo": 3,
+  "rushN": 36,
+  "rushBest": 29,
+  "rushNeed": 20,
+  "secret": {
+   "type": "combo",
+   "k": 8
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 2,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 11,
+    "role": "p",
+    "dir": 2,
+    "after": 1.2146649453788996
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "role": "m",
+    "dir": 3,
+    "after": 2.7389746848493814
+   },
+   {
+    "x": 4,
+    "y": 10,
+    "role": "p",
+    "dir": 0,
+    "after": 0.36920076981186867
+   },
+   {
+    "x": 1,
+    "y": 6,
+    "role": "p",
+    "dir": 2,
+    "after": 28.97737189079635
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "name": "Киевская ",
+  "n": 20,
+  "base": 0,
+  "best": 15,
+  "bestCombo": 4,
+  "need": 10,
+  "good": 14,
+  "combo": 3,
+  "rushN": 40,
+  "rushBest": 31,
+  "rushNeed": 21,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 6,
+    "y": 4,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 11,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 10,
+    "role": "p",
+    "dir": 0,
+    "after": 12.994518900522962
+   },
+   {
+    "x": 5,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "name": "Парк Победы",
+  "n": 20,
+  "base": 0,
+  "best": 18,
+  "bestCombo": 13,
+  "need": 12,
+  "good": 17,
+  "combo": 9,
+  "rushN": 40,
+  "rushBest": 36,
+  "rushNeed": 25,
+  "secret": {
+   "type": "fast",
+   "k": 60
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 9,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 9,
+    "role": "b",
+    "dir": 1,
+    "after": 2.2311945278197527
+   },
+   {
+    "x": 3,
+    "y": 9,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 8,
+    "role": "m",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "role": "m",
+    "dir": 2,
+    "after": 7.176672965288162
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "name": "Партизанская",
+  "n": 20,
+  "base": 0,
+  "best": 13,
+  "bestCombo": 5,
+  "need": 9,
+  "good": 12,
+  "combo": 3,
+  "rushN": 40,
+  "rushBest": 24,
+  "rushNeed": 16,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 2,
+    "y": 8,
+    "role": "b",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 10,
+    "role": "b",
+    "dir": 1,
+    "after": 8.015776304528117
+   },
+   {
+    "x": 6,
+    "y": 8,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 11,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "role": "b",
+    "dir": 3,
+    "after": 39.71619840711355
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "name": "Измайловская",
+  "n": 20,
+  "base": 0,
+  "best": 18,
+  "bestCombo": 5,
+  "need": 12,
+  "good": 17,
+  "combo": 3,
+  "rushN": 40,
+  "rushBest": 36,
+  "rushNeed": 25,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 7,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 7,
+    "role": "b",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "role": "k",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 2,
+    "role": "b",
+    "dir": 1,
+    "after": 19.193403454264626
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "name": "Электрозаводская",
+  "n": 22,
+  "base": 13,
+  "best": 20,
+  "bestCombo": 3,
+  "need": 15,
+  "good": 18,
+  "combo": 3,
+  "rushN": 44,
+  "rushBest": 41,
+  "rushNeed": 28,
+  "secret": {
+   "type": "maxRoles",
+   "k": 6
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 4,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 17.864860240370035
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 7,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 9,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "role": "m",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 2,
+    "role": "m",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "role": "p",
+    "dir": 1,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "name": "ВДНХ",
+  "n": 18,
+  "base": 0,
+  "best": 10,
+  "bestCombo": 3,
+  "need": 7,
+  "good": 9,
+  "combo": 3,
+  "rushN": 36,
+  "rushBest": 19,
+  "rushNeed": 13,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "role": "e",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "name": "Рижская",
+  "n": 20,
+  "base": 0,
+  "best": 17,
+  "bestCombo": 7,
+  "need": 12,
+  "good": 16,
+  "combo": 5,
+  "rushN": 40,
+  "rushBest": 26,
+  "rushNeed": 18,
+  "secret": {
+   "type": "fast",
+   "k": 42
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 4,
+    "y": 5,
+    "role": "b",
+    "dir": 3,
+    "after": 7.526076684007421
+   },
+   {
+    "x": 4,
+    "y": 8,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 7,
+    "role": "c",
+    "dir": 3,
+    "after": 5.408891036640853
+   },
+   {
+    "x": 5,
+    "y": 5,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "name": "Проспект Мира",
+  "n": 20,
+  "base": 10,
+  "best": 19,
+  "bestCombo": 6,
+  "need": 13,
+  "good": 17,
+  "combo": 4,
+  "rushN": 40,
+  "rushBest": 38,
+  "rushNeed": 26,
+  "secret": {
+   "type": "noLost"
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 2,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 8,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 9,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "role": "e",
+    "dir": 1,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "name": "Сухаревская",
+  "n": 22,
+  "base": 0,
+  "best": 20,
+  "bestCombo": 6,
+  "need": 14,
+  "good": 18,
+  "combo": 4,
+  "rushN": 44,
+  "rushBest": 36,
+  "rushNeed": 25,
+  "secret": {
+   "type": "combo",
+   "k": 8
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 4,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 10,
+    "role": "p",
+    "dir": 0,
+    "after": 6.048039280576631
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "role": "s",
+    "dir": 0,
+    "after": 30.858930429676548
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 3.9620008058845997
+   },
+   {
+    "x": 6,
+    "y": 4,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 10,
+    "role": "s",
+    "dir": 3,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "name": "Тургеневская",
+  "n": 22,
+  "base": 0,
+  "best": 9,
+  "bestCombo": 3,
+  "need": 6,
+  "good": 8,
+  "combo": 3,
+  "rushN": 44,
+  "rushBest": 24,
+  "rushNeed": 16,
+  "secret": {
+   "type": "maxRoles",
+   "k": 5
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 10,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 1,
+    "role": "e",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 17.937230058014393
+   },
+   {
+    "x": 1,
+    "y": 8,
+    "role": "c",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 9,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "role": "c",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 8,
+    "role": "p",
+    "dir": 2,
+    "after": 8.801513481885195
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "name": "Китай-город",
+  "n": 22,
+  "base": 1,
+  "best": 20,
+  "bestCombo": 6,
+  "need": 14,
+  "good": 18,
+  "combo": 4,
+  "rushN": 44,
+  "rushBest": 42,
+  "rushNeed": 29,
+  "secret": {
+   "type": "combo",
+   "k": 5
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 7,
+    "y": 3,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 9,
+    "role": "c",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 8,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 10,
+    "role": "k",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 10,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "role": "c",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 10,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "name": "Третьяковская",
+  "n": 22,
+  "base": 0,
+  "best": 17,
+  "bestCombo": 7,
+  "need": 12,
+  "good": 16,
+  "combo": 5,
+  "rushN": 44,
+  "rushBest": 21,
+  "rushNeed": 14,
+  "secret": {
+   "type": "combo",
+   "k": 5
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 4,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "role": "p",
+    "dir": 0,
+    "after": 12.176376851275563
+   },
+   {
+    "x": 7,
+    "y": 11,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "role": "r",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "role": "r",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 2,
+    "role": "p",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "role": "m",
+    "dir": 0,
+    "after": 9.371273359283805
+   },
+   {
+    "x": 1,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 6,
+    "role": "p",
+    "dir": 0,
+    "after": 16.148720951750875
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "name": "Ленинский проспект",
+  "n": 24,
+  "base": 1,
+  "best": 21,
+  "bestCombo": 8,
+  "need": 15,
+  "good": 19,
+  "combo": 6,
+  "rushN": 44,
+  "rushBest": 39,
+  "rushNeed": 27,
+  "secret": {
+   "type": "maxRoles",
+   "k": 7
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 4,
+    "y": 1,
+    "role": "e",
+    "dir": 3,
+    "after": 11.668574220966548
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "role": "b",
+    "dir": 3,
+    "after": 27.328296588384546
+   },
+   {
+    "x": 6,
+    "y": 7,
+    "role": "p",
+    "dir": 2,
+    "after": 0.006345590576529503
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "role": "b",
+    "dir": 1,
+    "after": 29.07317752065137
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "role": "b",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 11,
+    "role": "s",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 3,
+    "role": "c",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 8,
+    "role": "p",
+    "dir": 1,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "name": "Планерная",
+  "n": 20,
+  "base": 0,
+  "best": 11,
+  "bestCombo": 3,
+  "need": 7,
+  "good": 10,
+  "combo": 3,
+  "rushN": 40,
+  "rushBest": 22,
+  "rushNeed": 15,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 7,
+    "y": 7,
+    "role": "k",
+    "dir": 3,
+    "after": 6.153552043484524
+   },
+   {
+    "x": 6,
+    "y": 5,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 11,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 10,
+    "role": "p",
+    "dir": 3,
+    "after": 16.189887129003182
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 3,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 3,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 7,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "name": "Сходненская",
+  "n": 20,
+  "base": 0,
+  "best": 14,
+  "bestCombo": 4,
+  "need": 10,
+  "good": 13,
+  "combo": 3,
+  "rushN": 40,
+  "rushBest": 21,
+  "rushNeed": 14,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 7,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 5,
+    "role": "g",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 8,
+    "role": "g",
+    "dir": 0,
+    "after": 13.720227228477597
+   },
+   {
+    "x": 4,
+    "y": 11,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 11,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "name": "Тушинская",
+  "n": 22,
+  "base": 0,
+  "best": 16,
+  "bestCombo": 4,
+  "need": 11,
+  "good": 15,
+  "combo": 3,
+  "rushN": 44,
+  "rushBest": 38,
+  "rushNeed": 26,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 2,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "role": "b",
+    "dir": 3,
+    "after": 12.107047700555995
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "role": "e",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 11,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 1,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "role": "b",
+    "dir": 0,
+    "after": 4.405787063296884
+   },
+   {
+    "x": 4,
+    "y": 8,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "name": "Полежаевская",
+  "n": 22,
+  "base": 0,
+  "best": 14,
+  "bestCombo": 3,
+  "need": 10,
+  "good": 13,
+  "combo": 3,
+  "rushN": 44,
+  "rushBest": 34,
+  "rushNeed": 23,
+  "secret": {
+   "type": "noRole",
+   "role": "s"
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 1,
+    "role": "m",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 3,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 8,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 5,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 6,
+    "role": "p",
+    "dir": 2,
+    "after": 5.301428577513434
+   },
+   {
+    "x": 7,
+    "y": 2,
+    "role": "c",
+    "dir": 0,
+    "after": 27.486471462179907
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "role": "m",
+    "dir": 2,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "name": "Баррикадная",
+  "n": 22,
+  "base": 0,
+  "best": 8,
+  "bestCombo": 2,
+  "need": 5,
+  "good": 7,
+  "combo": 3,
+  "rushN": 44,
+  "rushBest": 16,
+  "rushNeed": 11,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 7,
+    "y": 5,
+    "role": "r",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 5,
+    "role": "b",
+    "dir": 3,
+    "after": 27.665736684575677
+   },
+   {
+    "x": 5,
+    "y": 8,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 11,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 11,
+    "role": "r",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 11,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 9,
+    "role": "b",
+    "dir": 0,
+    "after": 18.140619341284037
+   },
+   {
+    "x": 5,
+    "y": 7,
+    "role": "r",
+    "dir": 3,
+    "after": 2.2665398102253675
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "role": "p",
+    "dir": 1,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "name": "Пушкинская",
+  "n": 24,
+  "base": 13,
+  "best": 23,
+  "bestCombo": 8,
+  "need": 16,
+  "good": 21,
+  "combo": 6,
+  "rushN": 44,
+  "rushBest": 42,
+  "rushNeed": 29,
+  "secret": {
+   "type": "combo",
+   "k": 10
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 9,
+    "role": "m",
+    "dir": 2,
+    "after": 20.939333233982325
+   },
+   {
+    "x": 5,
+    "y": 8,
+    "role": "p",
+    "dir": 1,
+    "after": 26.31000836379826
+   },
+   {
+    "x": 3,
+    "y": 10,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 5,
+    "role": "b",
+    "dir": 3,
+    "after": 35.66207921132445
+   },
+   {
+    "x": 6,
+    "y": 2,
+    "role": "m",
+    "dir": 3,
+    "after": 8.842157050967216
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 1,
+    "role": "g",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 8,
+    "role": "k",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 9,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "name": "Кузнецкий Мост",
+  "n": 24,
+  "base": 0,
+  "best": 21,
+  "bestCombo": 9,
+  "need": 15,
+  "good": 19,
+  "combo": 6,
+  "rushN": 44,
+  "rushBest": 38,
+  "rushNeed": 26,
+  "secret": {
+   "type": "combo",
+   "k": 7
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 2.382303159683943
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "role": "e",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "role": "c",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "role": "s",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 8,
+    "role": "p",
+    "dir": 0,
+    "after": 0.8637444693595171
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "role": "c",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 8,
+    "role": "b",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0.5648560379631817
+   },
+   {
+    "x": 3,
+    "y": 6,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 9,
+    "role": "p",
+    "dir": 1,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "name": "Пролетарская",
+  "n": 26,
+  "base": 0,
+  "best": 9,
+  "bestCombo": 2,
+  "need": 6,
+  "good": 8,
+  "combo": 3,
+  "rushN": 44,
+  "rushBest": 13,
+  "rushNeed": 9,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 3,
+    "y": 10,
+    "role": "p",
+    "dir": 0,
+    "after": 10.518396509578452
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "role": "b",
+    "dir": 2,
+    "after": 29.542584732407704
+   },
+   {
+    "x": 4,
+    "y": 5,
+    "role": "g",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 11,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 11,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "role": "r",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "role": "g",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 1,
+    "role": "p",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "role": "c",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 9,
+    "role": "c",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "role": "p",
+    "dir": 2,
+    "after": 18.19979866594076
+   },
+   {
+    "x": 5,
+    "y": 10,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 11,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "role": "b",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "name": "Объект «Раменки»",
+  "n": 20,
+  "base": 0,
+  "best": 14,
+  "bestCombo": 8,
+  "need": 10,
+  "good": 13,
+  "combo": 6,
+  "rushN": 40,
+  "rushBest": 22,
+  "rushNeed": 15,
+  "secret": {
+   "type": "combo",
+   "k": 6
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 2,
+    "role": "r",
+    "dir": 3,
+    "after": 12.549014459364116
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "role": "p",
+    "dir": 1,
+    "after": 8.34792179428041
+   },
+   {
+    "x": 3,
+    "y": 2,
+    "role": "b",
+    "dir": 3,
+    "after": 3.1941436529159546
+   },
+   {
+    "x": 7,
+    "y": 5,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 3,
+    "role": "b",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 6,
+    "role": "r",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 9,
+    "role": "p",
+    "dir": 1,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "name": "Бункер на Таганке",
+  "n": 22,
+  "base": 0,
+  "best": 20,
+  "bestCombo": 10,
+  "need": 14,
+  "good": 18,
+  "combo": 7,
+  "rushN": 44,
+  "rushBest": 41,
+  "rushNeed": 28,
+  "secret": {
+   "type": "combo",
+   "k": 8
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 7,
+    "y": 3,
+    "role": "r",
+    "dir": 3,
+    "after": 33.60356640070677
+   },
+   {
+    "x": 3,
+    "y": 9,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 8,
+    "role": "b",
+    "dir": 3,
+    "after": 18.19951164536178
+   },
+   {
+    "x": 7,
+    "y": 1,
+    "role": "e",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 1,
+    "role": "e",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "role": "r",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "role": "r",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "name": "Спецтоннель Д-6",
+  "n": 24,
+  "base": 0,
+  "best": 15,
+  "bestCombo": 6,
+  "need": 10,
+  "good": 14,
+  "combo": 4,
+  "rushN": 44,
+  "rushBest": 5,
+  "rushNeed": 3,
+  "secret": {
+   "type": "combo",
+   "k": 10
+  },
+  "secOrig": true,
+  "bestActs": [
+   {
+    "x": 6,
+    "y": 4,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 10,
+    "role": "p",
+    "dir": 0,
+    "after": 6.8789425771683455
+   },
+   {
+    "x": 7,
+    "y": 3,
+    "role": "b",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 8,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 6,
+    "role": "r",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 10,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 7,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 3,
+    "y": 3,
+    "role": "b",
+    "dir": 3,
+    "after": 10.201613547396846
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "role": "k",
+    "dir": 0,
+    "after": 0
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "name": "Кремлёвская",
+  "n": 28,
+  "base": 0,
+  "best": 14,
+  "bestCombo": 3,
+  "need": 10,
+  "good": 13,
+  "combo": 3,
+  "rushN": 44,
+  "rushBest": 15,
+  "rushNeed": 10,
+  "secret": {
+   "type": "combo",
+   "k": 4
+  },
+  "secOrig": false,
+  "bestActs": [
+   {
+    "x": 5,
+    "y": 10,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 0,
+    "role": "e",
+    "dir": 1,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 11,
+    "role": "p",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 2,
+    "y": 7,
+    "role": "e",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 6,
+    "y": 5,
+    "role": "p",
+    "dir": 2,
+    "after": 36.73468350956682
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 4,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 11,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 1,
+    "y": 3,
+    "role": "p",
+    "dir": 2,
+    "after": 0
+   },
+   {
+    "x": 7,
+    "y": 3,
+    "role": "b",
+    "dir": 3,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 11,
+    "role": "p",
+    "dir": 0,
+    "after": 0
+   },
+   {
+    "x": 5,
+    "y": 3,
+    "role": "g",
+    "dir": 2,
+    "after": 5.541303553036414
+   }
+  ]
+ }
+]

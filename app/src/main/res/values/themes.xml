@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Passengers" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bar</item>
+    </style>
+    <color name="bg">#14182B</color>
+    <color name="bar">#171C33</color>
+    <color name="ic_bg">#E4262C</color>
+</resources>

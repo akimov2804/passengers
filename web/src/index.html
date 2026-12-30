@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#14182b">
+<title>Пассажиры</title>
+<meta name="description" content="Головоломка в духе Lemmings про московское метро">
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="boot"><div class="logo-m">М</div><div class="boot-t">Пассажиры</div><div class="boot-bar"><i></i></div></div>
+<div id="app">
+
+  <!-- Главное меню -->
+  <section id="scr-menu" class="screen active">
+    <canvas id="menu3d"></canvas>
+    <div class="menu-shade"></div>
+    <div class="menu-top">
+      <div class="logo">
+        <div class="logo-m">М</div>
+        <h1>Пассажиры</h1>
+        <p class="tagline">Выведи толпу со станции, пока она не закрылась</p>
+      </div>
+    </div>
+    <div class="menu-stats" id="menu-stats"></div>
+    <div class="menu-buttons">
+      <button class="btn big primary" data-go="map">Играть</button>
+      <button class="btn big" id="btn-shift">Смена <small id="shift-sub"></small></button>
+      <button class="btn big" id="btn-daily">Станция дня <small id="daily-sub"></small></button>
+      <button class="btn big gold" id="btn-weekly">Событие недели <small id="weekly-sub"></small></button>
+      <div class="row2">
+        <button class="btn" data-go="album">Альбом</button>
+        <button class="btn" data-go="settings">Настройки</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Схема метро -->
+  <section id="scr-map" class="screen">
+    <header class="bar">
+      <button class="icon-btn" data-go="menu" aria-label="Назад">‹</button>
+      <h2>Схема линий</h2>
+      <div class="star-total" id="map-stars">★ 0</div>
+    </header>
+    <div class="scroll" id="map-list"></div>
+  </section>
+
+  <!-- Альбом -->
+  <section id="scr-album" class="screen">
+    <header class="bar">
+      <button class="icon-btn" data-go="menu" aria-label="Назад">‹</button>
+      <h2>Коллекция</h2>
+      <div class="star-total" id="album-count">0/0</div>
+    </header>
+    <div class="scroll" id="album-body"></div>
+  </section>
+
+  <!-- Настройки -->
+  <section id="scr-settings" class="screen">
+    <header class="bar">
+      <button class="icon-btn" data-go="menu" aria-label="Назад">‹</button>
+      <h2>Настройки</h2><div></div>
+    </header>
+    <div class="scroll pad">
+      <label class="toggle"><span>Звук</span><input type="checkbox" id="set-sound"><i></i></label>
+      <label class="toggle"><span>Вибрация</span><input type="checkbox" id="set-vibro"><i></i></label>
+      <label class="toggle"><span>Подсказки на первых станциях</span><input type="checkbox" id="set-tips"><i></i></label>
+      <label class="toggle"><span>Красивая графика (тени, чёткость)</span><input type="checkbox" id="set-quality"><i></i></label>
+      <button class="btn" id="btn-tut" style="width:100%;margin-bottom:10px">Пройти обучение заново</button>
+      <div class="howto">
+        <h3>Как играть</h3>
+        <p>Пассажиры выходят из поезда и идут сами. Упираясь в стену, они поворачивают. Если дойдут до края платформы, вернутся в вагон и уедут. Таких игра помечает красным <b>!</b></p>
+        <p>Коснись пассажира, и откроется меню ролей. Пока меню открыто, время стоит, а точки на полу показывают, куда он пойдёт.</p>
+        <p><b>👉 Указатель</b> (стрелки ↑→↓←) ставит на пол табличку и уходит по ней. Все, кто наступит на табличку, повернут туда же.</p>
+        <p><b>🚧 Стойка</b> ставит ограждение и идёт дальше. Об него разворачиваются. Рядом с турникетом стойка подпирает его открытым.</p>
+        <p><b>🔧 Ремонтник</b> открывает служебную дверь, и через неё дальше ходят все.</p>
+        <p><b>🚩 Экскурсовод</b> ведёт за собой группу. <b>🎻 Музыкант</b> останавливает толпу на шесть секунд. <b>🧹 Уборщица</b> моет пол, по мокрому скользят быстрее. <b>🔄 Дежурная</b>: коснись эскалатора, и он поедет обратно.</p>
+        <p>Табличку можно повернуть: просто коснись её. Кнопки − и + сверху меняют, как часто люди выходят из вагонов.</p>
+        <p>Пассажиры с ⇄ идут на пересадку: им нужен жёлтый «ПЕРЕХОД», а не выход. Туристы сворачивают куда попало, курьеры на самокатах не смотрят на таблички, а люди в наушниках не идут за Спринтером и не слушают музыку.</p>
+        <p><b>⚡ Спринтер</b> бежит быстро и уводит за собой всех, кого догонит.</p>
+        <p><b>😤 Ворчун</b> проходит сквозь ленту ремонта и обрывает её целиком, но злит соседей.</p>
+        <p>Выходы подряд разгоняют поток: ×2, ×3, ×5. Звёзды дают за проход, за почти полный выход и за поток.</p>
+      </div>
+      <div class="row2"><button class="btn" id="btn-export">Скопировать сохранение</button><button class="btn" id="btn-import">Загрузить сохранение</button></div>
+      <button class="btn danger" id="btn-reset">Сбросить прогресс</button>
+      <p class="muted center small" id="ver"></p>
+    </div>
+  </section>
+
+  <!-- Игра -->
+  <section id="scr-game" class="screen">
+    <div class="hud">
+      <button class="icon-btn" id="btn-pause" aria-label="Пауза">❚❚</button>
+      <div class="hud-mid">
+        <div class="hud-name"><i class="dot" id="hud-dot"></i><span id="hud-name"></span><span class="tag" id="hud-tag"></span></div>
+        <div class="hud-prog"><div class="bar-bg"><div class="bar-need" id="hud-needmark"></div><div class="bar-fill" id="hud-fill"></div></div><span id="hud-count">0/0</span></div>
+      </div>
+      <div class="hud-stars" id="hud-stars"><i>★</i><i>★</i><i>★</i></div>
+      <div class="hud-right">
+        <div class="timer" id="hud-time">0:00</div>
+        <div class="combo" id="hud-combo"><b>×1</b><i id="hud-combo-bar"></i></div>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <canvas id="cv"></canvas>
+      <div id="fl"></div>
+      <div id="hud-danger"></div>
+      <div id="rate"><button id="rate-minus" aria-label="Реже">−</button><div><b>обычно</b><div class="dots"></div><small>выход из вагонов</small></div><button id="rate-plus" aria-label="Чаще">+</button></div>
+      <div id="combo-banner"></div>
+      <div id="radial"></div>
+      <div id="coach"></div>
+      <div class="toast" id="toast"></div>
+    </div>
+    <div class="toolbar" id="toolbar"></div>
+  </section>
+
+  <!-- Модальные окна -->
+  <div class="modal" id="m-intro"><div class="card" id="intro-card"></div></div>
+  <div class="modal" id="m-pause"><div class="card">
+    <h2>Пауза</h2>
+    <button class="btn big primary" id="p-resume">Продолжить</button>
+    <button class="btn big" id="p-hint">💡 Подсказка</button>
+    <button class="btn big" id="p-restart">Заново</button>
+    <button class="btn big" id="p-exit">Выйти</button>
+  </div></div>
+  <div class="modal" id="m-result"><div class="card" id="result-card"></div></div>
+  <div class="modal" id="m-shift"><div class="card" id="shift-card"></div></div>
+  <div class="modal" id="m-confirm"><div class="card" id="confirm-card"></div></div>
+</div>
+<script>/*JS*/</script>
+</body>
+</html>
