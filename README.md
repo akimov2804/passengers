@@ -1,56 +1,54 @@
-# Пассажиры
+# Passengers
 
-Головоломка в духе Lemmings про московское метро. Пассажиры выходят из поезда и идут сами, а игрок раздаёт им роли, чтобы вывести толпу со станции до закрытия.
+[На русском](README.ru.md)
 
-![Меню, схема линий и станция](docs/screens.png)
+A Lemmings-style puzzle game about the Moscow metro. Passengers get off the train and walk on their own, and the player gives them roles to lead the crowd out before the station closes.
 
-52 станции на шести линиях и секретное Метро-2, девять ролей, пересадки, ежедневная станция и режим «Смена» с улучшениями. Работает офлайн, без рекламы и покупок.
+![Menu, metro map and a station](docs/screens.png)
 
-Игра написана на JavaScript и Three.js. Для Android она завёрнута в небольшое приложение на Kotlin с WebView, а собранный `web/dist/index.html` открывается и в браузере.
+52 stations on six lines plus the secret Metro-2, nine roles, transfers, a daily station and a roguelike shift mode with upgrades. Works offline, no ads or purchases. The game is in Russian.
 
-## Что внутри
+It is written in JavaScript with Three.js. On Android it runs inside a small Kotlin app with a WebView, and the built `web/dist/index.html` opens in a browser as well.
 
-- `app/` - Android-приложение (Kotlin, WebView). Игра лежит в `app/src/main/assets/index.html`.
-- `web/src/` - исходники игры: `sim.js` (симуляция и прогноз пути), `levels.js` (ветки, станции, редкие пассажиры), `render3d.js` (3D на Three.js), `main.js` (интерфейс, обучение, режимы), `style.css`, `index.html`. `three.min.js` - Three.js r160 (MIT, лицензия рядом).
-- `web/tools/calib.js` - бот, который проходит уровни и выставляет цели на звёзды. Пишет `web/src/calib.gen.js`.
-- `.github/workflows/` - сборка APK и публикация веб-версии на GitHub Pages.
+## What's inside
 
-## Сборка APK
+- `app/`: the Android app. The game is in `app/src/main/assets/index.html`.
+- `web/src/`: game sources. `sim.js` is the simulation and path prediction, `levels.js` the lines and stations, `render3d.js` the 3D, `main.js` the interface, tutorial and modes. `three.min.js` is Three.js r160 (MIT, license next to it).
+- `web/tools/calib.js`: a bot that plays the levels and sets the star targets. Writes `web/src/calib.gen.js`.
+- `.github/workflows/`: builds the APK and publishes the web version to GitHub Pages.
 
-**Android Studio.** Открыть папку проекта, дождаться синхронизации Gradle, `Build → Build App Bundle(s) / APK(s) → Build APK(s)`. Готовый файл: `app/build/outputs/apk/debug/app-debug.apk`.
+## Building the APK
 
-**Командная строка** (нужен Android SDK, JDK 17):
+Open the folder in Android Studio, or run this with the Android SDK and JDK 17:
 
-```
+```bash
 ./gradlew assembleDebug
 ```
 
-**GitHub Actions.** APK лежит в артефактах последней сборки на вкладке Actions.
+The file is `app/build/outputs/apk/debug/app-debug.apk`. GitHub Actions also builds it, see the artifacts of the latest run.
 
-Релиз: `./gradlew assembleRelease`. Для своей подписи задать `PASSENGERS_KEYSTORE`, `PASSENGERS_KEYSTORE_PASSWORD`, `PASSENGERS_KEY_ALIAS`, `PASSENGERS_KEY_PASSWORD`. Без них релиз подписывается debug-ключом.
+For a signed release set `PASSENGERS_KEYSTORE`, `PASSENGERS_KEYSTORE_PASSWORD`, `PASSENGERS_KEY_ALIAS` and `PASSENGERS_KEY_PASSWORD`, then run `./gradlew assembleRelease`. Without them the debug key is used.
 
-## Правка игры
+## Changing the game
 
-1. Правишь файлы в `web/src/`.
-2. Если менял карты или роли - `node web/tools/check_maps.js`, потом `node web/tools/calib.js` (несколько минут).
-3. `python3 web/build.py` - собирает один `index.html` и кладёт его в assets.
+1. Edit the files in `web/src/`.
+2. If you changed maps or roles, run `node web/tools/check_maps.js` and then `node web/tools/calib.js` (takes a few minutes).
+3. Run `python3 web/build.py`. It bundles everything into one `index.html` and copies it to the app assets.
 
-Быстро проверить в браузере: открыть `web/dist/index.html`, включить в DevTools режим телефона.
+## Level format
 
-## Формат уровня
-
-Карта 9×13, островная платформа: пути в крайних столбцах, двери вагонов рядом с ними. Поле `style` задаёт оформление станции (колонны, пилоны, люстры, арки и т. п.).
+A 9×13 map with an island platform: tracks in the outer columns, train doors next to them. `style` sets how the station looks.
 
 ```
-#  стена/пилон   E  выход           T  турникет (открывается и закрывается)
-.  пол           D  дверь вагона    ^ > v <  эскалатор / траволатор
-o  колонна       n  скамья          =  пути (пассажир уезжает обратно)
-x  лента ремонта S  служебная дверь K  дежурная
-P  переход (только для пассажиров с пересадкой)
+#  wall/pylon    E  exit            T  turnstile (opens and closes)
+.  floor         D  train door      ^ > v <  escalator / moving walkway
+o  column        n  bench           =  tracks (the passenger rides back)
+x  repair tape   S  service door    K  attendant
+P  transfer (only for passengers who need it)
 ```
 
-## Повторы
+## Replays
 
-Шаг симуляции всегда 1/60 с, действия игрока пишутся в `G.log` с номером шага. Повтор - та же игра с тем же сидом, где лог применяется через `Sim.applyLog`.
+The simulation always steps at 1/60 s, and player actions are logged with the step number. A replay is the same game with the same seed and the log applied through `Sim.applyLog`.
 
-Неофициальный любительский проект, с Московским метрополитеном не связан.
+An unofficial hobby project, not affiliated with the Moscow Metro.

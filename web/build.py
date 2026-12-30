@@ -1,4 +1,4 @@
-"""Собирает web/src в один index.html и кладёт его в assets приложения."""
+"""Bundles web/src into one index.html and copies it to the app assets."""
 
 from pathlib import Path
 

@@ -16,7 +16,7 @@ android {
     }
 
     signingConfigs {
-        // Подпись релиза берётся из переменных окружения (см. README). Без них релиз подписывается debug-ключом.
+        // Release signing comes from environment variables (see README), otherwise the debug key is used.
         create("release") {
             val ks = System.getenv("PASSENGERS_KEYSTORE")
             if (ks != null && file(ks).exists()) {
