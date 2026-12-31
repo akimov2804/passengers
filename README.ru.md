@@ -4,6 +4,8 @@
 
 Головоломка в духе Lemmings про московское метро. Пассажиры выходят из поезда и идут сами, а игрок раздаёт им роли, чтобы вывести толпу со станции до закрытия.
 
+**[Играть в браузере](https://akimov2804.github.io/passengers/)** или **[скачать APK](https://akimov2804.github.io/)**
+
 ![Меню, схема линий и станция](docs/screens.png)
 
 52 станции на шести линиях и секретное Метро-2, девять ролей, пересадки, ежедневная станция и режим «Смена» с улучшениями. Работает офлайн, без рекламы и покупок.
@@ -27,7 +29,7 @@
 ./gradlew assembleDebug
 ```
 
-**GitHub Actions.** APK лежит в артефактах последней сборки на вкладке Actions.
+**GitHub Actions.** Подписанный APK появляется в Releases, когда меняется `versionName`.
 
 Релиз: `./gradlew assembleRelease`. Для своей подписи задать `PASSENGERS_KEYSTORE`, `PASSENGERS_KEYSTORE_PASSWORD`, `PASSENGERS_KEY_ALIAS`, `PASSENGERS_KEY_PASSWORD`. Без них релиз подписывается debug-ключом.
 

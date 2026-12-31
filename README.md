@@ -4,6 +4,8 @@
 
 A Lemmings-style puzzle game about the Moscow metro. Passengers get off the train and walk on their own, and the player gives them roles to lead the crowd out before the station closes.
 
+**[Play in the browser](https://akimov2804.github.io/passengers/)** or **[download the APK](https://akimov2804.github.io/)**
+
 ![Menu, metro map and a station](docs/screens.png)
 
 52 stations on six lines plus the secret Metro-2, nine roles, transfers, a daily station and a roguelike shift mode with upgrades. Works offline, no ads or purchases. The game is in Russian.
@@ -25,7 +27,7 @@ Open the folder in Android Studio, or run this with the Android SDK and JDK 17:
 ./gradlew assembleDebug
 ```
 
-The file is `app/build/outputs/apk/debug/app-debug.apk`. GitHub Actions also builds it, see the artifacts of the latest run.
+The file is `app/build/outputs/apk/debug/app-debug.apk`. GitHub Actions publishes a signed one in Releases when `versionName` changes.
 
 For a signed release set `PASSENGERS_KEYSTORE`, `PASSENGERS_KEYSTORE_PASSWORD`, `PASSENGERS_KEY_ALIAS` and `PASSENGERS_KEY_PASSWORD`, then run `./gradlew assembleRelease`. Without them the debug key is used.
 
